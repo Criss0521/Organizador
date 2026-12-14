@@ -1,0 +1,55 @@
+:root {
+    /* Fondos */
+    --fondo: #171718;
+    --superficie: #232325;
+    --borde: #34343a;
+
+    /* Verdes */
+    --verde: #2e7d32;
+    --verde-hover: #388e3c;
+    --verde-claro: #66bb6a;
+
+    /* Texto */
+    --texto: #ffffff;
+    --texto-suave: #b8b8bf;
+
+    /* Estados */
+    --error: #ff6b6b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+a { color: var(--verde-claro); }
+
+button {
+    cursor: pointer;
+    border: 0;
+    border-radius: 8px;
+    background: var(--verde);
+    color: var(--texto);
+    font-size: 1rem;
+    padding: .7rem 1rem;
+    transition: background .15s;
+}
+button:hover { background: var(--verde-hover); }
+
+input, select, textarea {
+    background: var(--fondo);
+    color: var(--texto);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: .65rem;
+    font-size: 1rem;
+}
+input::placeholder { color: var(--texto-suave); }
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--verde-claro);
+    outline-offset: 1px;
+}

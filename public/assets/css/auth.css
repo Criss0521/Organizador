@@ -1,0 +1,37 @@
+body {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.caja {
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+    padding: 2rem;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 360px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, .45);
+}
+
+.caja h1 {
+    text-align: center;
+    color: var(--verde-claro);
+    margin-top: 0;
+}
+
+.caja h2 {
+    margin: 0 0 .5rem;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+}
+
+form p { margin: 0; color: var(--texto-suave); font-size: .95rem; }
+
+.mensaje { color: var(--error) !important; min-height: 1.2em; }

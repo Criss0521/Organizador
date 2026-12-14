@@ -52,4 +52,6 @@ CREATE TABLE historial_items (
 
 INSERT INTO categorias (nombre, color) VALUES
   ('Tarea', '#4caf50'), ('Pago', '#e53935'),
-  ('Servicio', '#fb8c00'), ('Evento', '#1e88e5');
+  ('Servicio', '#fb8c00'), ('Evento', '#1e88e5'),
+  ('Cumpleaños', '#ec407a'), ('Examen', '#ab47bc'),
+  ('Deporte', '#26a69a'), ('Importante', '#fdd835');
