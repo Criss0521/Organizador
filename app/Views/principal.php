@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="<?= base_url('assets/css/principal.css') ?>">
 </head>
 <body>
+<?= view('partes/encabezado') ?>
 <div class="layout">
 
         <?= view('partes/sidebar', ['activo' => 'items', 'nombre' => $nombre]) ?>

@@ -6,7 +6,6 @@
 ?>
 
 <aside class="sidebar">
-    <h1>Organizador</h1>
     <nav>
         <a href="<?= base_url() ?>" class="<?= $activo === 'items' ? 'activo' : '' ?>">Mis ítems</a>
         <a href="<?= base_url('calendario') ?>" class="<?= $activo === 'calendario' ? 'activo' : '' ?>">Calendario</a>

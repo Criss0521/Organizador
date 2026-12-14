@@ -6,8 +6,7 @@ class Historial extends BaseController
 {
     public function index()
     {
-        // Se consulta con el builder (no con ItemModel) a propósito:
-        // el Modelo oculta los ítems eliminados, y acá queremos verlos.
+
         $registros = db_connect()->table('historial_items h')
             ->select('h.accion, h.fecha, i.titulo, i.deleted_at')
             ->join('items i', 'i.id = h.item_id')

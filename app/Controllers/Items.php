@@ -15,7 +15,6 @@ class Items extends BaseController
         $this->items = new ItemModel();
     }
 
-    // Id del usuario: SIEMPRE sale de la sesión, nunca de lo que manda el navegador
     private function uid(): int
     {
         return (int) session()->get('usuario_id');

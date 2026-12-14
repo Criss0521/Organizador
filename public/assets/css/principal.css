@@ -203,3 +203,18 @@ button.peligro:hover { background: #a63232; }
 .chip-editar    { background: #8a6d00; }
 .chip-completar { background: var(--verde); }
 .chip-eliminar  { background: #8e2a2a; }
+.topbar {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .7rem;
+    padding: 0 1.5rem;
+    background: var(--superficie);
+    border-bottom: 1px solid var(--borde);
+}
+.topbar h1 { margin: 0; font-size: 1.4rem; color: var(--verde-claro); }
+.topbar .logo { font-size: 1.6rem; }
+
+/* El contenido ocupa el resto de la altura, debajo de la barra */
+.layout { min-height: calc(100vh - 64px); }

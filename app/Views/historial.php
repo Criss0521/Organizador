@@ -22,6 +22,7 @@ $etiquetas = [
     <link rel="stylesheet" href="<?= base_url('assets/css/principal.css') ?>">
 </head>
 <body>
+<?= view('partes/encabezado') ?>
 <div class="layout sin-derecha">
 
     <?= view('partes/sidebar', ['activo' => 'historial', 'nombre' => $nombre]) ?>

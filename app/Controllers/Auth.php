@@ -7,7 +7,6 @@ use App\Models\UsuarioModel;
 
 class Auth extends BaseController
 {
-    // Muestra la pantalla de login/registro
         // Página de inicio de sesión
     public function index()
     {
@@ -17,7 +16,6 @@ class Auth extends BaseController
         return view('login');
     }
 
-    // Página de crear cuenta
     public function formRegistro()
     {
         if (session()->get('usuario_id')) {
